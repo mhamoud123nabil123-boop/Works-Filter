@@ -1,0 +1,46 @@
+.filter {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  text-align: center;
+}
+
+.filter li {
+  padding: 10px;
+  font-size: 20px;
+  background-color: #eee;
+  cursor: pointer;
+  transition-duration: 0.3s;
+  margin-right: 2px;
+}
+
+.filter li.active,
+.filter li:hover {
+  background-color: #991c1f;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.card {
+  width: calc((100% / 5) - 10px);
+  margin: 5px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 40px;
+}
+
+.web {
+  background-color: black;
+}
+.graphic {
+  background-color: blueviolet;
+}
+
+.marketing {
+  background-color: blue;
+}
